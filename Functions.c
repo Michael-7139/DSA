@@ -122,6 +122,11 @@ void randomArray(int arr[], int n, int lower, int upper) {
 		arr[i] = (rand() % (upper - lower + 1)) + lower;
 	}
 }
+void primteArray(int arr[], int n) {
+	for (int i = 0; i < n; i++) {
+		printf("%d ", arr[i]);
+	}
+}
 // int main() {
 	int n;
 	printf("Do dai mang: \n");
